@@ -20,6 +20,6 @@
 
 - [SwtichBoard](https://swtich-board.vercel.app/) - Full-stack web application for managing school attendance  
 
-- [Vedanth](https://github.com/shravanramakunja/Vedanth)AI food analysis app with real-time chat, nutrition insights, image recognition, and RAG-powered document retrieval.
+- [Vedanth](https://github.com/shravanramakunja/Vedanth)-AI food analysis app with real-time chat, nutrition insights, image recognition, and RAG-powered document retrieval.
   
 
