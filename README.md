@@ -18,8 +18,10 @@
 
 - [ZenAI](https://github.com/shravanramakunja/ZenAI) - Document-grounded healthcare assistant powered by Gemini 2.0 Flash and Retrieval-Augmented Generation (RAG).
 
-- [SwtichBoard](https://swtich-board.vercel.app/) - Full-stack web application for managing school attendance  
+- [SwtichBoard](https://swtich-board.vercel.app/) - Full-stack web application for managing school attendance
 
 - [Vedanth](https://github.com/shravanramakunja/Vedanth)-AI food analysis app with real-time chat, nutrition insights, image recognition, and RAG-powered document retrieval.
+
+- [Sky MCP](https://sky-mc-p.vercel.app/)-A Model Context Protocol (MCP) server that provides AI agents with access to a curated library of design themes, stored as a GitHub registry.
   
 
