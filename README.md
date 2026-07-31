@@ -8,8 +8,6 @@
 
 - [Inquisit](https://github.com/shravanramakunja/Inquisit) - RAG-based AI application for generating questions and evaluating answers from documents  
 
-- [TabZero](https://github.com/shravanramakunja/TabZero) - Minimal browser-based interface built with clean HTML for lightweight usage  (Open Source)
-
 - [CodeSage](https://github.com/shravanramakunja/CodeSage) - AI-powered GitHub code review system using Gemini for automated pull request feedback  
 
 - [CasualGPTx](https://github.com/shravanramakunja/CasualGPTx) - Lightweight conversational AI chatbot built using Transformers
