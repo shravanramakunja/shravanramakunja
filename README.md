@@ -14,8 +14,6 @@
 
 - [CasualGPTx](https://github.com/shravanramakunja/CasualGPTx) - Lightweight conversational AI chatbot built using Transformers
 
-- [Flow](https://github.com/shravanramakunja/Flow) - Intent-driven browser extension for managing tabs and boosting productivity  (Open Source)
-
 - [ZenAI](https://github.com/shravanramakunja/ZenAI) - Document-grounded healthcare assistant powered by Gemini 2.0 Flash and Retrieval-Augmented Generation (RAG).
 
 - [SwtichBoard](https://swtich-board.vercel.app/) - Full-stack web application for managing school attendance
@@ -23,5 +21,7 @@
 - [Vedanth](https://github.com/shravanramakunja/Vedanth)-AI food analysis app with real-time chat, nutrition insights, image recognition, and RAG-powered document retrieval.
 
 - [Sky MCP](https://sky-mc-p.vercel.app/)-A Model Context Protocol (MCP) server that provides AI agents with access to a curated library of design themes, stored as a GitHub registry.
+
+- [Foliofy](https://www.npmjs.com/package/create-foliofy)-A portfolio generator for developers — scaffold production-ready portfolios in seconds.
   
 
