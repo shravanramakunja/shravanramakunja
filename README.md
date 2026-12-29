@@ -4,7 +4,7 @@
 
 - [AutoBulkSender](https://github.com/shravanramakunja/AutoBulkSender) - Automates certificate creation and email delivery
 
-- [EventEase](https://github.com/shravanramakunja/EventEase) - Seamless event registration & check-in platform with automated workflows and attendance management  
+- [EventEase](https://github.com/shravanramakunja/EventEase) - Seamless event registration & check-in platform with automated workflows and attendance management *(200+ Users)*
 
 - [CodeSage](https://github.com/shravanramakunja/CodeSage) - AI-powered GitHub code review system using Gemini for automated pull request feedback  
 
