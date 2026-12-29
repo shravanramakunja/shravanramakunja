@@ -2,7 +2,7 @@
 <h3>Explain with Scripts 🙂</h3>
 <h3>Current Projects</h3>
 
-- [AutoBulkSender](https://github.com/shravanramakunja/AutoBulkSender) - Automates certificate creation and email delivery
+- [AutoBulkSender](https://github.com/shravanramakunja/AutoBulkSender) - Automates certificate creation and email delivery *(100+ certificates Delivered)*
 
 - [EventEase](https://github.com/shravanramakunja/EventEase) - Seamless event registration & check-in platform with automated workflows and attendance management *(200+ Users)*
 
