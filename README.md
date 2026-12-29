@@ -22,6 +22,6 @@
 
 - [Foliofy](https://www.npmjs.com/package/create-foliofy)-A portfolio generator for developers - scaffold production-ready portfolios in seconds.
 
-- [WrapMeUp](https://www.wrapmeup.cv) - GitHub Wrapped-style year in review built from your public GitHub activity(120+ visitors)
+- [WrapMeUp](https://www.wrapmeup.cv) - GitHub Wrapped-style year in review built from your public GitHub activity *(120+ visitors)*
   
 
